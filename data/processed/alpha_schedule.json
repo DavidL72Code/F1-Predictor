@@ -29,7 +29,7 @@
           "tied_grid_points": 1
         }
       },
-      "next_race_alpha": 0.3762,
+      "next_race_alpha": 0.3344,
       "schedule": [
         {
           "round": 1,
@@ -156,6 +156,12 @@
           "rounds_of_evidence": 20,
           "alpha": 0.3762,
           "in_season_alpha": 0.3
+        },
+        {
+          "round": 22,
+          "rounds_of_evidence": 21,
+          "alpha": 0.3344,
+          "in_season_alpha": 0.25
         }
       ],
       "walk_forward_benchmark": [
@@ -435,40 +441,40 @@
         {
           "year": 2026,
           "walk_forward": {
-            "spearman": 0.7062,
-            "mae": 3.414,
-            "ndcg": 0.9717,
-            "within_3": 57.55,
-            "winner_acc": 71.43,
-            "podium_acc": 23.81,
-            "races": 21
+            "spearman": 0.7146,
+            "mae": 3.362,
+            "ndcg": 0.9727,
+            "within_3": 58.04,
+            "winner_acc": 72.73,
+            "podium_acc": 22.73,
+            "races": 22
           },
           "ridge_only": {
-            "spearman": 0.6971,
-            "mae": 3.427,
-            "ndcg": 0.9675,
-            "within_3": 54.27,
-            "winner_acc": 57.14,
-            "podium_acc": 14.29,
-            "races": 21
+            "spearman": 0.7066,
+            "mae": 3.364,
+            "ndcg": 0.969,
+            "within_3": 55.53,
+            "winner_acc": 59.09,
+            "podium_acc": 13.64,
+            "races": 22
           },
           "xgboost_only": {
-            "spearman": 0.7061,
-            "mae": 3.435,
-            "ndcg": 0.9692,
-            "within_3": 57.11,
-            "winner_acc": 71.43,
-            "podium_acc": 23.81,
-            "races": 21
+            "spearman": 0.7139,
+            "mae": 3.39,
+            "ndcg": 0.97,
+            "within_3": 57.41,
+            "winner_acc": 72.73,
+            "podium_acc": 22.73,
+            "races": 22
           },
           "fixed_prior": {
-            "spearman": 0.7031,
-            "mae": 3.412,
-            "ndcg": 0.9702,
-            "within_3": 56.46,
-            "winner_acc": 61.9,
-            "podium_acc": 19.05,
-            "races": 21
+            "spearman": 0.7121,
+            "mae": 3.355,
+            "ndcg": 0.9714,
+            "within_3": 56.99,
+            "winner_acc": 63.64,
+            "podium_acc": 18.18,
+            "races": 22
           }
         }
       ]
@@ -498,7 +504,7 @@
           "tied_grid_points": 1
         }
       },
-      "next_race_alpha": 0.1538,
+      "next_race_alpha": 0.3444,
       "schedule": [
         {
           "round": 1,
@@ -521,20 +527,20 @@
         {
           "round": 4,
           "rounds_of_evidence": 3,
-          "alpha": 0.5333,
-          "in_season_alpha": 0.6
+          "alpha": 0.4833,
+          "in_season_alpha": 0.45
         },
         {
           "round": 5,
           "rounds_of_evidence": 4,
-          "alpha": 0.53,
-          "in_season_alpha": 0.575
+          "alpha": 0.5,
+          "in_season_alpha": 0.5
         },
         {
           "round": 6,
           "rounds_of_evidence": 5,
-          "alpha": 0.3864,
-          "in_season_alpha": 0.25
+          "alpha": 0.3636,
+          "in_season_alpha": 0.2
         },
         {
           "round": 7,
@@ -545,14 +551,14 @@
         {
           "round": 8,
           "rounds_of_evidence": 7,
-          "alpha": 0.3385,
-          "in_season_alpha": 0.2
+          "alpha": 0.3654,
+          "in_season_alpha": 0.25
         },
         {
           "round": 9,
           "rounds_of_evidence": 8,
-          "alpha": 0.5571,
-          "in_season_alpha": 0.6
+          "alpha": 0.3571,
+          "in_season_alpha": 0.25
         },
         {
           "round": 10,
@@ -563,8 +569,8 @@
         {
           "round": 11,
           "rounds_of_evidence": 10,
-          "alpha": 0.4688,
-          "in_season_alpha": 0.45
+          "alpha": 0.4375,
+          "in_season_alpha": 0.4
         },
         {
           "round": 12,
@@ -593,8 +599,8 @@
         {
           "round": 16,
           "rounds_of_evidence": 15,
-          "alpha": 0.4286,
-          "in_season_alpha": 0.4
+          "alpha": 0.1786,
+          "in_season_alpha": 0.05
         },
         {
           "round": 17,
@@ -611,8 +617,8 @@
         {
           "round": 19,
           "rounds_of_evidence": 18,
-          "alpha": 0.1625,
-          "in_season_alpha": 0.05
+          "alpha": 0.425,
+          "in_season_alpha": 0.4
         },
         {
           "round": 20,
@@ -623,8 +629,14 @@
         {
           "round": 21,
           "rounds_of_evidence": 20,
-          "alpha": 0.1538,
-          "in_season_alpha": 0.05
+          "alpha": 0.2308,
+          "in_season_alpha": 0.15
+        },
+        {
+          "round": 22,
+          "rounds_of_evidence": 21,
+          "alpha": 0.3444,
+          "in_season_alpha": 0.3
         }
       ],
       "walk_forward_benchmark": [
@@ -904,40 +916,40 @@
         {
           "year": 2026,
           "walk_forward": {
-            "spearman": 0.7037,
-            "mae": 3.438,
-            "ndcg": 0.9697,
-            "within_3": 55.36,
-            "winner_acc": 57.14,
-            "podium_acc": 19.05,
-            "races": 21
+            "spearman": 0.7128,
+            "mae": 3.39,
+            "ndcg": 0.9717,
+            "within_3": 56.58,
+            "winner_acc": 54.55,
+            "podium_acc": 22.73,
+            "races": 22
           },
           "ridge_only": {
-            "spearman": 0.6997,
-            "mae": 3.42,
-            "ndcg": 0.9677,
-            "within_3": 54.92,
-            "winner_acc": 47.62,
-            "podium_acc": 14.29,
-            "races": 21
+            "spearman": 0.7093,
+            "mae": 3.362,
+            "ndcg": 0.9694,
+            "within_3": 56.37,
+            "winner_acc": 45.45,
+            "podium_acc": 18.18,
+            "races": 22
           },
           "xgboost_only": {
-            "spearman": 0.7035,
-            "mae": 3.469,
-            "ndcg": 0.9708,
-            "within_3": 55.8,
-            "winner_acc": 66.67,
-            "podium_acc": 19.05,
-            "races": 21
+            "spearman": 0.7123,
+            "mae": 3.427,
+            "ndcg": 0.9713,
+            "within_3": 56.37,
+            "winner_acc": 63.64,
+            "podium_acc": 22.73,
+            "races": 22
           },
           "fixed_prior": {
-            "spearman": 0.7032,
-            "mae": 3.431,
-            "ndcg": 0.97,
-            "within_3": 55.36,
-            "winner_acc": 52.38,
-            "podium_acc": 19.05,
-            "races": 21
+            "spearman": 0.7123,
+            "mae": 3.383,
+            "ndcg": 0.9711,
+            "within_3": 56.37,
+            "winner_acc": 54.55,
+            "podium_acc": 18.18,
+            "races": 22
           }
         }
       ]
