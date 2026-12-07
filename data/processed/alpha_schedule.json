@@ -447,7 +447,7 @@
         {
           "year": 2026,
           "walk_forward": {
-            "spearman": 0.7199,
+            "spearman": 0.72,
             "mae": 3.321,
             "ndcg": 0.9732,
             "within_3": 58.48,
@@ -456,16 +456,16 @@
             "races": 23
           },
           "ridge_only": {
-            "spearman": 0.7138,
+            "spearman": 0.7139,
             "mae": 3.319,
-            "ndcg": 0.9701,
+            "ndcg": 0.9702,
             "within_3": 56.49,
             "winner_acc": 60.87,
             "podium_acc": 13.04,
             "races": 23
           },
           "xgboost_only": {
-            "spearman": 0.7195,
+            "spearman": 0.7196,
             "mae": 3.348,
             "ndcg": 0.9717,
             "within_3": 57.68,
@@ -474,7 +474,7 @@
             "races": 23
           },
           "fixed_prior": {
-            "spearman": 0.7188,
+            "spearman": 0.7189,
             "mae": 3.313,
             "ndcg": 0.9724,
             "within_3": 58.28,
@@ -928,16 +928,16 @@
         {
           "year": 2026,
           "walk_forward": {
-            "spearman": 0.7178,
+            "spearman": 0.7179,
             "mae": 3.353,
-            "ndcg": 0.9707,
+            "ndcg": 0.9708,
             "within_3": 57.09,
             "winner_acc": 56.52,
             "podium_acc": 17.39,
             "races": 23
           },
           "ridge_only": {
-            "spearman": 0.7159,
+            "spearman": 0.716,
             "mae": 3.322,
             "ndcg": 0.9702,
             "within_3": 56.89,
@@ -946,9 +946,9 @@
             "races": 23
           },
           "xgboost_only": {
-            "spearman": 0.7167,
+            "spearman": 0.7168,
             "mae": 3.393,
-            "ndcg": 0.9709,
+            "ndcg": 0.971,
             "within_3": 57.29,
             "winner_acc": 56.52,
             "podium_acc": 17.39,
@@ -957,7 +957,7 @@
           "fixed_prior": {
             "spearman": 0.7178,
             "mae": 3.345,
-            "ndcg": 0.9708,
+            "ndcg": 0.9709,
             "within_3": 56.49,
             "winner_acc": 47.83,
             "podium_acc": 17.39,
